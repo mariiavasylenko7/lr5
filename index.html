@@ -3,65 +3,100 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Центр підтримки | Створити звернення</title>
-    <link rel="stylesheet" href="lab5.css">
+    <title>HELP-DESK | Центр підтримки</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header class="main-header">
-        <div class="container">
-            <nav aria-label="Головна навігація">
-                <a href="/" class="logo">HELP-DESK 2026</a>
-            </nav>
-            <h1>Служба підтримки</h1>
-            <p>Ми допоможемо вирішити ваші питання якомога швидше</p>
-        </div>
-    </header>
 
-    <main id="main-content">
-        <section class="form-section">
-            <div class="container">
-                <h2>Надіслати запит</h2>
-                <p>Будь ласка, заповніть форму нижче. Наші спеціалісти нададуть відповідь протягом 24 годин.</p>
-                
+    <div class="grid-container">
+        
+        <header class="header">
+            <div class="logo">HELP-DESK 2026</div>
+            <nav aria-label="Головна навігація">
+                <a href="#">База знань</a>
+                <a href="#">Мої звернення</a>
+                <a href="#">Профіль</a>
+            </nav>
+        </header>
+
+        <aside class="sidebar">
+            <h3>Категорії питань</h3>
+            <nav aria-label="Меню категорій">
+                <ul>
+                    <li><a href="#">Технічна підтримка</a></li>
+                    <li><a href="#">Фінансові питання</a></li>
+                    <li><a href="#">Безпека аккаунту</a></li>
+                    <li><a href="#">API та інтеграції</a></li>
+                    <li><a href="#">Повідомити про баг</a></li>
+                </ul>
+            </nav>
+            <div class="ad-block">
+                <p><strong>Потрібна термінова допомога?</strong> Скористайтеся нашим чат-ботом у правому нижньому куті.</p>
+            </div>
+        </aside>
+
+        <main class="main-content" id="main-content">
+            <section class="hero-grid">
+                <h1>Створити нове звернення</h1>
+                <p>Опишіть вашу проблему, і ми знайдемо рішення.</p>
+            </section>
+
+            <section class="support-form-container">
                 <form action="#" method="post" class="support-form">
                     <div class="form-group">
-                        <label for="user-email">Ваша електронна адреса <span class="required">*</span></label>
-                        <input type="email" id="user-email" name="email" required aria-required="true" placeholder="example@mail.com">
+                        <label for="user-email">Ваш Email <span class="required">*</span></label>
+                        <input type="email" id="user-email" name="email" required aria-required="true">
                     </div>
 
                     <div class="form-group">
                         <label for="subject">Тема звернення <span class="required">*</span></label>
                         <select id="subject" name="subject" required>
-                            <option value="">Оберіть варіант...</option>
+                            <option value="">Оберіть тему...</option>
                             <option value="tech">Технічна проблема</option>
-                            <option value="billing">Оплата та рахунки</option>
-                            <option value="account">Налаштування аккаунту</option>
+                            <option value="billing">Оплата</option>
                         </select>
                     </div>
 
                     <div class="form-group">
                         <label for="description">Опис проблеми <span class="required">*</span></label>
-                        <textarea id="description" name="description" rows="5" required aria-describedby="desc-hint"></textarea>
-                        <small id="desc-hint">Докладно опишіть кроки, які призвели до помилки.</small>
+                        <textarea id="description" name="description" rows="4" required aria-describedby="desc-hint"></textarea>
+                        <small id="desc-hint">Додайте номер замовлення, якщо питання стосується оплати.</small>
                     </div>
 
-                    <div class="form-group">
-                        <label for="file-upload">Додати файл (скріншот)</label>
-                        <input type="file" id="file-upload" name="attachment">
-                    </div>
-
-                    <div class="form-actions">
-                        <button type="submit" class="btn btn-primary">Відправити запит</button>
-                    </div>
+                    <button type="submit" class="btn btn-primary">Відправити запит</button>
                 </form>
-            </div>
-        </section>
-    </main>
+            </section>
 
-    <footer class="main-footer">
-        <div class="container">
-            <p>&copy; 2026 Служба підтримки користувачів.</p>
-        </div>
-    </footer>
+            <h2>Статус сервісів</h2>
+            <div class="cards-grid">
+                <article class="card">
+                    <h3>Сервер API</h3>
+                    <p>Працює стабільно</p>
+                    <span class="status-indicator online">Online</span>
+                </article>
+                <article class="card">
+                    <h3>Оплата</h3>
+                    <p>Черга обробки: 2 хв</p>
+                    <span class="status-indicator online">Online</span>
+                </article>
+                <article class="card">
+                    <h3>Авторизація</h3>
+                    <p>Технічні роботи</p>
+                    <span class="status-indicator maintenance">Maintenance</span>
+                </article>
+                <article class="card">
+                    <h3>Моб. додаток</h3>
+                    <p>Оновлення бази</p>
+                    <span class="status-indicator online">Online</span>
+                </article>
+            </div>
+        </main>
+
+        <footer class="footer">
+            <p>2026 Служба підтримки користувачів</p>
+        </footer>
+
+    </div>
+
 </body>
 </html>
